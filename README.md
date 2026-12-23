@@ -21,7 +21,7 @@ A knight and a samurai fight the same enemy, the Dread Knight, across four time-
 
 ## Play the game
 
-**[Download for Windows (707 MB)](https://github.com/Rounak-UAlbertaCS/chronicles-of-the-warrior-aaa-style-ray-traced-game/releases/latest/download/ChroniclesOfTheWarrior-v1.0-Windows.zip)**, extract the whole folder and run `ChroniclesOfTheWarrior.exe`. It needs DirectX 12, and a ray-tracing GPU is recommended. The game is not code-signed, so Windows may show a SmartScreen warning.
+**[Download for Windows (707 MB)](https://github.com/Rounak-UAlbertaCS/chronicles-of-the-warrior-AAA-style-ray-traced-game/releases/latest/download/ChroniclesOfTheWarrior-v1.0-Windows.zip)**, extract the whole folder and run `ChroniclesOfTheWarrior.exe`. It needs DirectX 12, and a ray-tracing GPU is recommended. The game is not code-signed, so Windows may show a SmartScreen warning.
 
 ## Gameplay videos
 

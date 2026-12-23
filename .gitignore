@@ -1,0 +1,54 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/Renders/
+/[Rr]ecordings/
+*.log
+
+# IDE and OS
+*.csproj
+*.sln
+*.slnx
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Third-party packs: import these yourself (see README.md)
+/Assets/TerrainSampleAssets*
+/Assets/ObjectiveEnvironment_Assets*
+/Assets/ALP_Assets*
+/Assets/NatureStarterKit2*
+/Assets/Snow_mountain*
+/Assets/DoubleL*
+/Assets/DreamTree2*
+/Assets/EEJANAI_Team*
+/Assets/Vefects*
+/Assets/Free Slash VFX*
+/Assets/PyroParticles*
+/Assets/ReedsGen04-Reeds01*
+/Assets/Wolf
+/Assets/Wolf.meta
+/Assets/Weapons
+/Assets/Weapons.meta
+/Assets/Plugins*
+
+# Third-party models, animations, textures and sounds
+/Assets/Animations*
+/Assets/Settings/Vegetation*
+/Assets/Environment/Ruins/Models*
+/Assets/Environment/Ruins/Textures*
+*.fbx
+*.fbx.meta
+*.wav
+*.wav.meta
+*.mp3
+*.mp3.meta
+*.ogg
+*.ogg.meta

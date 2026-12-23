@@ -19,6 +19,10 @@ A knight and a samurai fight the same enemy, the Dread Knight, across four time-
 | ![Riding at sunset](docs/images/sunset-ride.jpg) | ![Duel at the Sunset Shore](docs/images/sunset-duel.jpg) |
 | ![Ruined Temple](docs/images/ruined-temple.jpg) | ![The Sanctum of Light](docs/images/sanctum.jpg) |
 
+## Play the game
+
+**[Download for Windows (707 MB)](https://github.com/Rounak-UAlbertaCS/chronicles-of-the-warrior-unity-hdrp/releases/latest/download/ChroniclesOfTheWarrior-v1.0-Windows.zip)**, extract the whole folder and run `ChroniclesOfTheWarrior.exe`. It needs DirectX 12, and a ray-tracing GPU is recommended. The game is not code-signed, so Windows may show a SmartScreen warning.
+
 ## Gameplay videos
 
 | Version | Video |
@@ -33,7 +37,7 @@ This repository holds the **desktop HDRP version**. The VR and Android versions 
 
 The original work: all gameplay, AI, rendering and editor-tool **C# code**, the custom shaders, the four scenes, animation controllers, lighting and project settings, and the generated church and temple geometry.
 
-**Third-party models, animations, textures, sounds and plugins are not included**, because their licences belong to their authors. The code and scenes can be read as they are, but the game will not run from this repository alone. The videos above show the finished game.
+**Third-party models, animations, textures, sounds and plugins are not included**, because their licences belong to their authors. The code and scenes can be read as they are, but the game will not run from this repository alone. To play it, use the Windows download above.
 
 ## Project report
 

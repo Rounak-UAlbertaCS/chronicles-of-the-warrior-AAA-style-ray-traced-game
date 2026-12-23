@@ -1,6 +1,6 @@
-# Chronicles of the Warrior
+# Chronicles of the Warrior: A AAA-Style Ray-Traced Action Game
 
-**A cinematic third-person action game with real-time ray tracing, HRTF spatial audio and DualSense haptics, built in Unity 6 HDRP.**
+**A cinematic third-person action game with real-time DirectX 12 ray tracing, HRTF spatial audio and DualSense haptics, built in Unity 6 HDRP.**
 
 ![Unity](https://img.shields.io/badge/Unity-6000.6.0f1-black?logo=unity)
 ![HDRP](https://img.shields.io/badge/HDRP-17.6-2E4372)
@@ -21,7 +21,7 @@ A knight and a samurai fight the same enemy, the Dread Knight, across four time-
 
 ## Play the game
 
-**[Download for Windows (707 MB)](https://github.com/Rounak-UAlbertaCS/chronicles-of-the-warrior-unity-hdrp/releases/latest/download/ChroniclesOfTheWarrior-v1.0-Windows.zip)**, extract the whole folder and run `ChroniclesOfTheWarrior.exe`. It needs DirectX 12, and a ray-tracing GPU is recommended. The game is not code-signed, so Windows may show a SmartScreen warning.
+**[Download for Windows (707 MB)](https://github.com/Rounak-UAlbertaCS/chronicles-of-the-warrior-aaa-style-ray-traced-game/releases/latest/download/ChroniclesOfTheWarrior-v1.0-Windows.zip)**, extract the whole folder and run `ChroniclesOfTheWarrior.exe`. It needs DirectX 12, and a ray-tracing GPU is recommended. The game is not code-signed, so Windows may show a SmartScreen warning.
 
 ## Gameplay videos
 
